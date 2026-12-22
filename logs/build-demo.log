@@ -1,0 +1,14 @@
+make: Entering directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+make CC=x86_64-linux-gnu-gcc -C /lib/modules/7.0.0-48-generic/build M=/home/tinhthien/sbpipe_20785_7084/kit/driver modules
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-48-generic'
+make[2]: Entering directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+  CC [M]  sbpipe.o
+  MODPOST Module.symvers
+  CC [M]  sbpipe.mod.o
+  CC [M]  .module-common.o
+  LD [M]  sbpipe.ko
+  BTF [M] sbpipe.ko
+Skipping BTF generation for sbpipe.ko due to unavailability of vmlinux
+make[2]: Leaving directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-48-generic'
+make: Leaving directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'

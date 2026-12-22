@@ -1,0 +1,87 @@
+Tue Dec 22 06:59:40 PM UTC 2026
+Linux ldd-final 7.0.0-48-generic #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 x86_64 GNU/Linux
+4
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+make: Entering directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+make CC=x86_64-linux-gnu-gcc -C /lib/modules/7.0.0-48-generic/build M=/home/tinhthien/sbpipe_20785_7084/kit/driver clean
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-48-generic'
+make[2]: Entering directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+make[2]: Leaving directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-48-generic'
+make: Leaving directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+make: Entering directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+make CC=x86_64-linux-gnu-gcc -C /lib/modules/7.0.0-48-generic/build M=/home/tinhthien/sbpipe_20785_7084/kit/driver modules
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-48-generic'
+make[2]: Entering directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+  CC [M]  sbpipe.o
+  MODPOST Module.symvers
+  CC [M]  sbpipe.mod.o
+  CC [M]  .module-common.o
+  LD [M]  sbpipe.ko
+  BTF [M] sbpipe.ko
+Skipping BTF generation for sbpipe.ko due to unavailability of vmlinux
+make[2]: Leaving directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-48-generic'
+make: Leaving directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+crw------- 1 root root 239, 0 Dec 22 18:59 /dev/sbpipe0
+crw------- 1 root root 239, 1 Dec 22 18:59 /dev/sbpipe1
+4096
+T04 wake latency 1.453 s
+FAIL T04 latency >= 1s
+PASS T11 expected failure detected
+make: Entering directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+make CC=x86_64-linux-gnu-gcc -C /lib/modules/7.0.0-48-generic/build M=/home/tinhthien/sbpipe_20785_7084/kit/driver clean
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-48-generic'
+make[2]: Entering directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+  CLEAN   Module.symvers
+make[2]: Leaving directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-48-generic'
+make: Leaving directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+make: Entering directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+make CC=x86_64-linux-gnu-gcc -C /lib/modules/7.0.0-48-generic/build M=/home/tinhthien/sbpipe_20785_7084/kit/driver modules
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-48-generic'
+make[2]: Entering directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+  CC [M]  sbpipe.o
+  MODPOST Module.symvers
+  CC [M]  sbpipe.mod.o
+  CC [M]  .module-common.o
+  LD [M]  sbpipe.ko
+  BTF [M] sbpipe.ko
+Skipping BTF generation for sbpipe.ko due to unavailability of vmlinux
+make[2]: Leaving directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-48-generic'
+make: Leaving directory '/home/tinhthien/sbpipe_20785_7084/kit/driver'
+crw------- 1 root root 239, 0 Dec 22 18:59 /dev/sbpipe0
+crw------- 1 root root 239, 1 Dec 22 18:59 /dev/sbpipe1
+128
+PASS T01
+PASS T02
+PASS T03
+T04 wake latency 0.000 s
+PASS T04
+PASS T05
+PASS T06
+PASS T07
+PASS T08
+rmmod: ERROR: Module sbpipe is in use
+PASS T10
+crw------- 1 root root 239, 0 Dec 22 18:59 /dev/sbpipe0
+crw------- 1 root root 239, 1 Dec 22 18:59 /dev/sbpipe1
+4096
+writer=0 sent=6978642 unique=6978642 missing=0
+writer=1 sent=7050017 unique=7050017 missing=0
+writer=2 sent=6965582 unique=6965582 missing=0
+writer=3 sent=6933578 unique=6933578 missing=0
+4W+4R seconds=60.008 missing=0 duplicate=0 mixed=0 extra=0
+PASS T09
+[17790.736664] sbpipe-1797965980-5276
+[17792.789457] sbpipe: loading out-of-tree module taints kernel.
+[17792.789464] sbpipe: module verification failed: signature and/or required key missing - tainting kernel
+[17792.790321] sbpipe: major=239 capacity=4096 devices=2
+[17794.350061] sbpipe: unloaded
+[17797.033346] sbpipe: major=239 capacity=128 devices=2
+[17798.106618] sbpipe: unloaded
+[17798.163777] sbpipe: major=239 capacity=4096 devices=2
+[17853.694641] sbpipe: unloaded
+PASS T12
+EXIT=0

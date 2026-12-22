@@ -1,0 +1,2 @@
+T04 wake latency 1.453 s
+FAIL T04 latency >= 1s
