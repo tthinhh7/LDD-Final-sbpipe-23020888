@@ -1,0 +1,8 @@
+driver/.*.cmd
+*.o
+*.ko
+*.mod*
+Module.symvers
+modules.order
+tests/check
+*.bundle
